@@ -35,12 +35,17 @@
     });
   }
 
+  // 只允许 http/https 链接，防止数据源里混入 javascript: 之类的协议
+  function safeUrl(u) {
+    return /^https?:\/\//i.test(String(u || "")) ? String(u) : "#";
+  }
+
   function renderItem(it) {
     var isFin = it.category === "finance";
     var tagCls = isFin ? "tag-finance" : "tag-tech";
     var meta = it.publishedAt ? formatTime(it.publishedAt) : formatHeat(it.heat);
     return (
-      '<li class="item"><a class="item-link" href="' + escapeHtml(it.url) + '" target="_blank" rel="noopener noreferrer">' +
+      '<li class="item"><a class="item-link" href="' + escapeHtml(safeUrl(it.url)) + '" target="_blank" rel="noopener noreferrer">' +
       '<span class="rank' + (it.rank <= 3 ? " is-top" : "") + '">' + it.rank + "</span>" +
       '<div class="item-body"><h2 class="item-title">' + escapeHtml(it.title) + "</h2>" +
       '<div class="item-meta"><span class="tag ' + tagCls + '">' + (isFin ? "财经" : "科技") + "</span>" +

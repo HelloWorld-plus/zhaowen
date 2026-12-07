@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:32:52.188Z",
+  "generatedAt": "2026-12-07T13:31:08.258Z",
   "total": 15,
   "counts": {
     "finance": 7,
@@ -8,26 +8,46 @@
   "items": [
     {
       "rank": 1,
-      "title": "美股半导体股盘前延续跌势",
-      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcimun3289315.d.html",
+      "title": "全通教育：全课云AI平台尚未形成商业收入",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcimvc7018317.d.html",
       "source": "新浪财经",
       "category": "finance",
-      "heat": 175322,
-      "publishedAt": "2026-12-07T12:27:56.000Z",
-      "summary": "美股半导体股盘前延续跌势，英伟达(NVDA.O)跌幅扩大至5%，美光科技(MU.O)跌4.8%，AMD(AMD.O)、迈威尔科技(MRVL.O)跌近4%，SK海力士(SKHY.O)跌3.6%。"
+      "heat": 8084,
+      "publishedAt": "2026-12-07T13:24:47.000Z",
+      "summary": "全通教育(300359)12月7日在互动平台表示，公司连续十几年为运营商中国移动建设运营省级“和教育”平台，承建全国电子学生证平台，公司具备千万级用户大平台应用的开发与运营能力。除公司落地的AI校园安全、AI体育、AI校园生活、膳安通学校食"
     },
     {
       "rank": 2,
-      "title": "SpaceX停止对与特斯拉潜在合并事项的评估",
-      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcimun3290589.d.html",
-      "source": "新浪财经",
+      "title": "CoreWeave美股盘前跌超10%，公司拟发行700万股股票和9300万份预融资认股权证",
+      "url": "https://wallstreetcn.com/livenews/3211565",
+      "source": "华尔街见闻",
       "category": "finance",
-      "heat": 119783,
-      "publishedAt": "2026-12-07T12:29:49.000Z",
-      "summary": "SpaceX停止对与特斯拉潜在合并事项的评估。"
+      "heat": 2,
+      "publishedAt": "2026-12-07T13:13:03.000Z",
+      "summary": "CoreWeave美股盘前跌超10%，CoreWeave提交文件，拟发行700万股股票和9300万份认股权证。此次发行包括700万股股票、可认购5000万股股票的5000万份认股权证，以及可认购4300万股股票的4300万份预融资认股权证。"
     },
     {
       "rank": 3,
+      "title": "国晟科技：光伏业务板块主要子公司尚未恢复生产 公司股票12月9日起被实施其他风险警示简称变更为“ST国晟”",
+      "url": "https://finance.eastmoney.com/a/202612073949142611.html",
+      "source": "东方财富",
+      "category": "finance",
+      "heat": 53,
+      "publishedAt": "2026-12-07T12:42:03.000Z",
+      "summary": "【国晟科技：光伏业务板块主要子公司尚未恢复生产 公司股票12月9日起被实施其他风险警示简称变更为“ST国晟”】国晟科技(603778.SH)公告称，因公司光伏业务板块主要子公司自2026年9月8日起停产，截至公告披露日尚未恢复生产，根据相关"
+    },
+    {
+      "rank": 4,
+      "title": "达瑞电子：公司看好物理ai及机器人领域发展前景，正积极布局探索",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcimuk6542222.d.html",
+      "source": "新浪财经",
+      "category": "finance",
+      "heat": 4185,
+      "publishedAt": "2026-12-07T13:27:32.000Z",
+      "summary": "有投资者在互动平台向达瑞电子（300976.SZ）提问，公司风投的企业在物理ai及机器人方面的有哪些？12月7日，公司回答表示，公司看好物理ai及机器人领域发展前景，正积极布局探索。"
+    },
+    {
+      "rank": 5,
       "title": "特斯拉美股盘前下挫",
       "url": "https://wallstreetcn.com/livenews/3211538",
       "source": "华尔街见闻",
@@ -37,7 +57,7 @@
       "summary": "特斯拉美股盘前下挫，跌超11%；SpaceX盘前拉升，涨超2%，报道称，特斯拉已终止与SpaceX有关两家公司合并的谈判。"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "特斯拉终止与SpaceX的合并谈判",
       "url": "https://wallstreetcn.com/livenews/3211537",
       "source": "华尔街见闻",
@@ -47,94 +67,74 @@
       "summary": "特斯拉与SpaceX已终止有关潜在业务合并的谈判，此前两家公司的特别委员会未能就包括估值在内的交易条款达成一致。特斯拉为探讨深化与SpaceX关系而成立的特别委员会已解散。特斯拉特别委员会聘请的顾问也已终止聘用。特斯拉表示，双方未能就包括估"
     },
     {
-      "rank": 5,
-      "title": "美国拟放宽商业火箭发射监管，目标2035年实现年发射1万次",
-      "url": "https://wallstreetcn.com/livenews/3211505",
-      "source": "华尔街见闻",
-      "category": "finance",
-      "heat": 2,
-      "publishedAt": "2026-12-07T11:05:07.000Z",
-      "summary": "美国交通部计划公布两项联邦航空管理局（FAA）监管规则调整提案，以简化商业火箭发射审批流程。第一项提案拟允许在政府所有的商业发射场使用此前已获FAA批准的联邦地面安全服务的企业，免于遵守部分地面安全要求；第二项提案拟将火箭残骸可能造成伤害的"
-    },
-    {
-      "rank": 6,
-      "title": "中央政治局：完善资本市场稳市机制",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%EF%BC%9A%E5%AE%8C%E5%96%84%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA%E7%A8%B3%E5%B8%82%E6%9C%BA%E5%88%B6",
-      "source": "百度热搜·财经",
-      "category": "finance",
-      "heat": 4843486,
-      "publishedAt": null,
-      "summary": "12月7日，中共中央政治局召开会议分析研究2027年经济工作。会议提出实施更加积极有效的财政政策与适度宽松的货币政策，并强调完善资本市场稳市机制。专家解读指出，本次部署意味着稳市机制趋于常态化制度安排，将为明年资本市场平稳运行提供稳定政策底"
-    },
-    {
       "rank": 7,
-      "title": "崔东树：电动车已成百姓绝对刚需",
-      "url": "https://www.baidu.com/s?wd=%E5%B4%94%E4%B8%9C%E6%A0%91%EF%BC%9A%E7%94%B5%E5%8A%A8%E8%BD%A6%E5%B7%B2%E6%88%90%E7%99%BE%E5%A7%93%E7%BB%9D%E5%AF%B9%E5%88%9A%E9%9C%80",
-      "source": "百度热搜",
-      "category": "tech",
-      "heat": 7712902,
-      "publishedAt": null,
-      "summary": "近日，乘联分会崔东树发文称，电动车正成为越来越多百姓的绝对刚需，建议加快经济型电动车统一标准制定，完善驾照、补贴及监管政策，推动企业聚焦民生出行与出口需求。"
+      "title": "永福股份与中建八局签署战略合作协议",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcimvc7020353.d.html",
+      "source": "新浪财经",
+      "category": "finance",
+      "heat": 1341,
+      "publishedAt": "2026-12-07T13:29:01.000Z",
+      "summary": "12月7日，永福股份与中国建筑第八工程局有限公司（简称“中建八局”）签署战略合作协议。双方将在境内外围绕新能源、清洁能源、智能电网、储能、分布式光储、零碳电力系统及相关基础设施、AIDC数据中心及能源配套等领域开展合作。"
     },
     {
       "rank": 8,
-      "title": "李开复谈中美AI",
-      "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E5%BC%80%E5%A4%8D%E8%B0%88%E4%B8%AD%E7%BE%8EAI",
-      "source": "百度热搜·财经",
-      "category": "tech",
-      "heat": 4686172,
-      "publishedAt": null,
-      "summary": ""
-    },
-    {
-      "rank": 9,
       "title": "《穷爸爸富爸爸》作者宣布清仓加密货币",
       "url": "https://www.baidu.com/s?wd=%E3%80%8A%E7%A9%B7%E7%88%B8%E7%88%B8%E5%AF%8C%E7%88%B8%E7%88%B8%E3%80%8B%E4%BD%9C%E8%80%85%E5%AE%A3%E5%B8%83%E6%B8%85%E4%BB%93%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81",
       "source": "百度热搜·财经",
       "category": "tech",
-      "heat": 4526711,
+      "heat": 4373204,
       "publishedAt": null,
       "summary": "12月6日，罗伯特·清崎宣布100%清仓加密货币，称担忧人工智能破解系统。他警告大规模崩盘已至，但随后改口仍看好其长期未来。"
     },
     {
-      "rank": 10,
-      "title": "国内酒水行业仍处深度调整",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%86%85%E9%85%92%E6%B0%B4%E8%A1%8C%E4%B8%9A%E4%BB%8D%E5%A4%84%E6%B7%B1%E5%BA%A6%E8%B0%83%E6%95%B4",
+      "rank": 9,
+      "title": "李开复谈中美AI",
+      "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E5%BC%80%E5%A4%8D%E8%B0%88%E4%B8%AD%E7%BE%8EAI",
       "source": "百度热搜·财经",
-      "category": "finance",
-      "heat": 4054092,
+      "category": "tech",
+      "heat": 4053965,
       "publishedAt": null,
-      "summary": "三季度国内酒水行业仍处深度调整，景气指数44.86低于50荣枯线。前10月酒类制造利润降16.4%，结构分化且终端库存承压。"
+      "summary": "近日，零一万物CEO李开复谈及中美AI竞争时表示，美国AI或许会像iPhone一样以高利润率创造巨额利润，而中国AI则会像Android终端一样凭借庞大市场实现普及，中国AI以规模为优势降低成本，其应用将不断扩大。"
+    },
+    {
+      "rank": 10,
+      "title": "崔东树：电动车已成百姓绝对刚需",
+      "url": "https://www.baidu.com/s?wd=%E5%B4%94%E4%B8%9C%E6%A0%91%EF%BC%9A%E7%94%B5%E5%8A%A8%E8%BD%A6%E5%B7%B2%E6%88%90%E7%99%BE%E5%A7%93%E7%BB%9D%E5%AF%B9%E5%88%9A%E9%9C%80",
+      "source": "百度热搜·财经",
+      "category": "tech",
+      "heat": 3897031,
+      "publishedAt": null,
+      "summary": "近日，乘联分会崔东树发文称，电动车正成为越来越多百姓的绝对刚需，建议加快经济型电动车统一标准制定，完善驾照、补贴及监管政策，推动企业聚焦民生出行与出口需求。"
     },
     {
       "rank": 11,
-      "title": "含产线操作工：比亚迪为现有百万员工全员缴纳五险一金，去年缴纳社保超 200 亿元",
-      "url": "https://www.ithome.com/1/038/271.htm",
-      "source": "IT之家",
+      "title": "航展首日国产飞机猛签大单",
+      "url": "https://www.baidu.com/s?wd=%E8%88%AA%E5%B1%95%E9%A6%96%E6%97%A5%E5%9B%BD%E4%BA%A7%E9%A3%9E%E6%9C%BA%E7%8C%9B%E7%AD%BE%E5%A4%A7%E5%8D%95",
+      "source": "百度热搜·财经",
       "category": "tech",
-      "heat": null,
-      "publishedAt": "2026-12-07T12:22:26.000Z",
-      "summary": "<p data-vmark=\"84e2\">IT之家 12 月 7 日消息，比亚迪集团-品牌及公关处总经理李云飞今日发文，介绍比亚迪社保缴纳情况。</p><p data-vmark=\"0cfa\">据介绍，<strong>比亚迪为现有百万员工（"
+      "heat": 3745947,
+      "publishedAt": null,
+      "summary": "12月7日，第十六届珠海航展首日，中国商飞签署超200架国产飞机大单，涵盖C919与C909系列，迈向产业化新征程。"
     },
     {
       "rank": 12,
-      "title": "游戏制作人山内一典：暂时没有计划推出《跑车浪漫旅》新作",
-      "url": "https://www.ithome.com/1/038/258.htm",
+      "title": "IBM 将举办系列活动，加速企业后量子密码迁移",
+      "url": "https://www.ithome.com/1/038/286.htm",
       "source": "IT之家",
       "category": "tech",
       "heat": null,
-      "publishedAt": "2026-12-07T11:53:40.000Z",
-      "summary": "<p data-vmark=\"d9ae\">IT之家 12 月 7 日消息，《跑车浪漫旅 7》发售即将满 5 周年，本作销量已超过 1300 万份，是索尼 PS5 平台最畅销的独占游戏之一。该系列游戏制作人山内一典最近接受日媒《Fami 通》"
+      "publishedAt": "2026-12-07T13:10:26.000Z",
+      "summary": "<p data-vmark=\"dc63\">IT之家 12 月 7 日消息，IBM 今日宣布启动系列活动，<strong>帮助企业和政府加快向后量子密码学（PQC）转移</strong>。美国国家安全局（NSA）和英国国家网络安全中心（NCS"
     },
     {
       "rank": 13,
-      "title": "24.98 万元，2026 款理想 i6 首个完整交付月突破 20000 辆",
-      "url": "https://www.ithome.com/1/038/257.htm",
+      "title": "新版冷热饮水机国家标准发布，新增即热式饮水机升温时间考核等",
+      "url": "https://www.ithome.com/1/038/285.htm",
       "source": "IT之家",
       "category": "tech",
       "heat": null,
-      "publishedAt": "2026-12-07T11:52:00.000Z",
-      "summary": "<p data-vmark=\"67e3\">IT之家 12 月 7 日消息，理想汽车今日宣布，2026 款理想 i6 首个完整交付月突破 20,000 辆。88.9% 一年保值率，位列 2026 年 10 月纯电车型第一。</p><p sty"
+      "publishedAt": "2026-12-07T13:10:17.000Z",
+      "summary": "<p data-vmark=\"f6f7\">IT之家 12 月 7 日消息，市场监管总局今日发文称，冷热饮水机凭借安装灵活、取水便捷的优势，市场规模稳步增长。近日，市场监管总局（国家标准委）修订发布《冷热饮水机》（GB/T 22090—202"
     },
     {
       "rank": 14,
@@ -142,18 +142,18 @@
       "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
       "source": "Hacker News",
       "category": "tech",
-      "heat": 127,
+      "heat": 252,
       "publishedAt": "2026-12-07T11:35:17.000Z",
       "summary": ""
     },
     {
       "rank": 15,
-      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
-      "url": "https://chetaslua.github.io/pelican-ride/",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
       "source": "Hacker News",
       "category": "tech",
-      "heat": 793,
-      "publishedAt": "2026-12-07T03:41:28.000Z",
+      "heat": 222,
+      "publishedAt": "2026-12-07T10:46:20.000Z",
       "summary": ""
     }
   ],
@@ -170,7 +170,7 @@
       "name": "百度热搜",
       "ok": true,
       "fetched": 25,
-      "kept": 3
+      "kept": 2
     },
     {
       "id": "eastmoney",
@@ -183,8 +183,8 @@
       "id": "sina7x24",
       "name": "新浪财经",
       "ok": true,
-      "fetched": 24,
-      "kept": 24
+      "fetched": 25,
+      "kept": 25
     },
     {
       "id": "wallstreetcn",
@@ -198,7 +198,7 @@
       "name": "第一财经",
       "ok": true,
       "fetched": 25,
-      "kept": 12
+      "kept": 14
     },
     {
       "id": "jiemian",
@@ -231,16 +231,15 @@
     {
       "id": "geekpark",
       "name": "极客公园",
-      "ok": true,
-      "fetched": 25,
-      "kept": 3
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "hn",
       "name": "Hacker News",
       "ok": true,
-      "fetched": 25,
-      "kept": 17
+      "fetched": 23,
+      "kept": 16
     }
   ]
 }

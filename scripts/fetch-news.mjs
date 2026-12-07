@@ -264,6 +264,7 @@ for (const src of SOURCES) {
     let kept = 0;
     for (const it of raw) {
       if (!it.title || !it.url) continue;
+      if (!/^https?:\/\//i.test(it.url)) continue; // 丢弃非 http(s) 链接
       let category = src.category;
       if (category === "auto") {
         category = classify(it.title, true);
