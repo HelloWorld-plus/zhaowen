@@ -1,0 +1,246 @@
+{
+  "generatedAt": "2026-12-07T12:22:23.846Z",
+  "total": 15,
+  "counts": {
+    "finance": 7,
+    "tech": 8
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "台积电美股盘前跌超3%",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcimuk6504109.d.html",
+      "source": "新浪财经",
+      "category": "finance",
+      "heat": 60223,
+      "publishedAt": "2026-12-07T12:15:10.000Z",
+      "summary": "台积电美股盘前跌超3%，现报347.657美元。"
+    },
+    {
+      "rank": 2,
+      "title": "特斯拉美股盘前下挫，跌超11%；SpaceX盘前拉升，涨超2%，报道称，特斯拉已终止与SpaceX有关两家公司合并的谈判",
+      "url": "https://wallstreetcn.com/livenews/3211538",
+      "source": "华尔街见闻",
+      "category": "finance",
+      "heat": 2,
+      "publishedAt": "2026-12-07T11:49:06.000Z",
+      "summary": "特斯拉美股盘前下挫，跌超11%；SpaceX盘前拉升，涨超2%，报道称，特斯拉已终止与SpaceX有关两家公司合并的谈判。"
+    },
+    {
+      "rank": 3,
+      "title": "美国拟放宽商业火箭发射监管，目标2035年实现年发射1万次",
+      "url": "https://wallstreetcn.com/livenews/3211505",
+      "source": "华尔街见闻",
+      "category": "finance",
+      "heat": 2,
+      "publishedAt": "2026-12-07T11:05:07.000Z",
+      "summary": "美国交通部计划公布两项联邦航空管理局（FAA）监管规则调整提案，以简化商业火箭发射审批流程。第一项提案拟允许在政府所有的商业发射场使用此前已获FAA批准的联邦地面安全服务的企业，免于遵守部分地面安全要求；第二项提案拟将火箭残骸可能造成伤害的"
+    },
+    {
+      "rank": 4,
+      "title": "中央政治局：完善资本市场稳市机制",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%EF%BC%9A%E5%AE%8C%E5%96%84%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA%E7%A8%B3%E5%B8%82%E6%9C%BA%E5%88%B6",
+      "source": "百度热搜·财经",
+      "category": "finance",
+      "heat": 4843402,
+      "publishedAt": null,
+      "summary": "12月7日，中共中央政治局召开会议分析研究2027年经济工作。会议提出实施更加积极有效的财政政策与适度宽松的货币政策，并强调完善资本市场稳市机制。专家解读指出，本次部署意味着稳市机制趋于常态化制度安排，将为明年资本市场平稳运行提供稳定政策底"
+    },
+    {
+      "rank": 5,
+      "title": "崔东树：电动车已成百姓绝对刚需",
+      "url": "https://www.baidu.com/s?wd=%E5%B4%94%E4%B8%9C%E6%A0%91%EF%BC%9A%E7%94%B5%E5%8A%A8%E8%BD%A6%E5%B7%B2%E6%88%90%E7%99%BE%E5%A7%93%E7%BB%9D%E5%AF%B9%E5%88%9A%E9%9C%80",
+      "source": "百度热搜",
+      "category": "tech",
+      "heat": 7713640,
+      "publishedAt": null,
+      "summary": "近日，乘联分会崔东树发文称，电动车正成为越来越多百姓的绝对刚需，建议加快经济型电动车统一标准制定，完善驾照、补贴及监管政策，推动企业聚焦民生出行与出口需求。"
+    },
+    {
+      "rank": 6,
+      "title": "《穷爸爸富爸爸》作者宣布清仓加密货币",
+      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E7%A9%B7%E7%88%B8%E7%88%B8%E5%AF%8C%E7%88%B8%E7%88%B8%E3%80%8B%E4%BD%9C%E8%80%85%E5%AE%A3%E5%B8%83%E6%B8%85%E4%BB%93%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81",
+      "source": "百度热搜·财经",
+      "category": "tech",
+      "heat": 4528896,
+      "publishedAt": null,
+      "summary": "12月6日，罗伯特·清崎宣布100%清仓加密货币，称担忧人工智能破解系统。他警告大规模崩盘已至，但随后改口仍看好其长期未来。"
+    },
+    {
+      "rank": 7,
+      "title": "国内酒水行业仍处深度调整",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%86%85%E9%85%92%E6%B0%B4%E8%A1%8C%E4%B8%9A%E4%BB%8D%E5%A4%84%E6%B7%B1%E5%BA%A6%E8%B0%83%E6%95%B4",
+      "source": "百度热搜·财经",
+      "category": "finance",
+      "heat": 4061263,
+      "publishedAt": null,
+      "summary": "三季度国内酒水行业仍处深度调整，景气指数44.86低于50荣枯线。前10月酒类制造利润降16.4%，结构分化且终端库存承压。"
+    },
+    {
+      "rank": 8,
+      "title": "阿布扎比国家石油公司（ADNOC）：谅解备忘录为各公司分阶段探索数字融资建立了框架。",
+      "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcimvc6968021.d.html",
+      "source": "新浪财经",
+      "category": "finance",
+      "heat": 3365,
+      "publishedAt": "2026-12-07T12:07:34.000Z",
+      "summary": "阿布扎比国家石油公司（ADNOC）：谅解备忘录为各公司分阶段探索数字融资建立了框架。"
+    },
+    {
+      "rank": 9,
+      "title": "阳普医疗：邓冠华及赵吉庆表决权恢复",
+      "url": "https://www.baidu.com/s?wd=%E9%98%B3%E6%99%AE%E5%8C%BB%E7%96%97%EF%BC%9A%E9%82%93%E5%86%A0%E5%8D%8E%E5%8F%8A%E8%B5%B5%E5%90%89%E5%BA%86%E8%A1%A8%E5%86%B3%E6%9D%83%E6%81%A2%E5%A4%8D",
+      "source": "百度热搜·财经",
+      "category": "finance",
+      "heat": 3580547,
+      "publishedAt": null,
+      "summary": "12月6日，阳普医疗股东邓冠华及赵吉庆合计20.86%的表决权恢复，公司由格力金投控股变更为无控股股东及无实际控制人状态。"
+    },
+    {
+      "rank": 10,
+      "title": "人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈判，美股盘前跌超 10%",
+      "url": "https://www.ithome.com/1/038/259.htm",
+      "source": "IT之家",
+      "category": "tech",
+      "heat": null,
+      "publishedAt": "2026-12-07T11:58:41.000Z",
+      "summary": "<p data-vmark=\"c6b1\">IT之家 12 月 7 日消息，特斯拉 12 月 7 日向美国证券交易委员会（SEC）提交 8-K 文件，宣布终止与 SpaceX 就潜在业务合并的谈判，双方未能就估值等交易条款达成一致。截至IT之"
+    },
+    {
+      "rank": 11,
+      "title": "游戏制作人山内一典：暂时没有计划推出《跑车浪漫旅》新作",
+      "url": "https://www.ithome.com/1/038/258.htm",
+      "source": "IT之家",
+      "category": "tech",
+      "heat": null,
+      "publishedAt": "2026-12-07T11:53:40.000Z",
+      "summary": "<p data-vmark=\"d9ae\">IT之家 12 月 7 日消息，《跑车浪漫旅 7》发售即将满 5 周年，本作销量已超过 1300 万份，是索尼 PS5 平台最畅销的独占游戏之一。该系列游戏制作人山内一典最近接受日媒《Fami 通》"
+    },
+    {
+      "rank": 12,
+      "title": "24.98 万元，2026 款理想 i6 首个完整交付月突破 20000 辆",
+      "url": "https://www.ithome.com/1/038/257.htm",
+      "source": "IT之家",
+      "category": "tech",
+      "heat": null,
+      "publishedAt": "2026-12-07T11:52:00.000Z",
+      "summary": "<p data-vmark=\"67e3\">IT之家 12 月 7 日消息，理想汽车今日宣布，2026 款理想 i6 首个完整交付月突破 20,000 辆。88.9% 一年保值率，位列 2026 年 10 月纯电车型第一。</p><p sty"
+    },
+    {
+      "rank": 13,
+      "title": "高通 25.74 亿新台币收购见臻，提升眼动追踪领域技术实力",
+      "url": "https://www.ithome.com/1/038/256.htm",
+      "source": "IT之家",
+      "category": "tech",
+      "heat": null,
+      "publishedAt": "2026-12-07T11:48:36.000Z",
+      "summary": "<p data-vmark=\"d695\">IT之家 12 月 7 日消息，Qualcomm（高通）今日宣布通过英国全资子公司<strong>收购中国台湾地区企业见臻科技 (Ganzin)</strong>。这笔价值约 25.74 亿新台币<"
+    },
+    {
+      "rank": 14,
+      "title": "RCE Exploit in TeamViewer",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "source": "Hacker News",
+      "category": "tech",
+      "heat": 104,
+      "publishedAt": "2026-12-07T11:35:17.000Z",
+      "summary": ""
+    },
+    {
+      "rank": 15,
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered i…",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "source": "Hacker News",
+      "category": "tech",
+      "heat": 786,
+      "publishedAt": "2026-12-07T03:41:28.000Z",
+      "summary": ""
+    }
+  ],
+  "sources": [
+    {
+      "id": "baidu-finance",
+      "name": "百度热搜·财经",
+      "ok": true,
+      "fetched": 25,
+      "kept": 25
+    },
+    {
+      "id": "baidu-realtime",
+      "name": "百度热搜",
+      "ok": true,
+      "fetched": 25,
+      "kept": 2
+    },
+    {
+      "id": "eastmoney",
+      "name": "东方财富",
+      "ok": true,
+      "fetched": 25,
+      "kept": 25
+    },
+    {
+      "id": "sina7x24",
+      "name": "新浪财经",
+      "ok": true,
+      "fetched": 25,
+      "kept": 25
+    },
+    {
+      "id": "wallstreetcn",
+      "name": "华尔街见闻",
+      "ok": true,
+      "fetched": 25,
+      "kept": 25
+    },
+    {
+      "id": "yicai",
+      "name": "第一财经",
+      "ok": true,
+      "fetched": 25,
+      "kept": 12
+    },
+    {
+      "id": "jiemian",
+      "name": "界面新闻",
+      "ok": true,
+      "fetched": 25,
+      "kept": 25
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家",
+      "ok": true,
+      "fetched": 25,
+      "kept": 25
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 5
+    },
+    {
+      "id": "solidot",
+      "name": "Solidot",
+      "ok": true,
+      "fetched": 20,
+      "kept": 11
+    },
+    {
+      "id": "geekpark",
+      "name": "极客公园",
+      "ok": true,
+      "fetched": 25,
+      "kept": 3
+    },
+    {
+      "id": "hn",
+      "name": "Hacker News",
+      "ok": true,
+      "fetched": 25,
+      "kept": 17
+    }
+  ]
+}

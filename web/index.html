@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>朝闻</title>
+  <meta name="description" content="每日财经科技热点">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="朝闻">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2f7">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <span class="topbar-title">朝闻</span>
+      <button class="icon-btn" id="refreshBtn" type="button" aria-label="刷新">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="ptr" id="ptr"><span class="ptr-spinner"></span></div>
+
+  <main class="main">
+    <section class="view" id="viewNews">
+      <div class="hero">
+        <p class="hero-date" id="heroDate"></p>
+        <h1 class="hero-title">今日热点</h1>
+        <p class="hero-sub" id="heroSub">正在加载…</p>
+      </div>
+
+      <div class="seg" id="seg" role="tablist">
+        <span class="seg-pill" id="segPill"></span>
+        <button class="seg-btn is-active" type="button" role="tab" data-filter="all">全部</button>
+        <button class="seg-btn" type="button" role="tab" data-filter="finance">财经</button>
+        <button class="seg-btn" type="button" role="tab" data-filter="tech">科技</button>
+      </div>
+
+      <div class="banner" id="installHint" hidden>
+        <div class="banner-title">先添加到主屏幕</div>
+        <div class="banner-text">点 Safari 底部的分享按钮，选「添加到主屏幕」，再从图标打开，才能收到每日推送。</div>
+      </div>
+
+      <ul class="list" id="list"></ul>
+      <div class="skeleton" id="skeleton" hidden></div>
+      <div class="state" id="state" hidden>
+        <p class="state-title" id="stateTitle"></p>
+        <p class="state-text" id="stateText"></p>
+        <button class="btn" id="retryBtn" type="button">重试</button>
+      </div>
+    </section>
+
+    <section class="view" id="viewSettings" hidden>
+      <div class="hero">
+        <p class="hero-date">设置</p>
+        <h1 class="hero-title">偏好</h1>
+      </div>
+
+      <div class="card">
+        <div class="row">
+          <div class="row-main">
+            <div class="row-title">每日推送</div>
+            <div class="row-sub" id="pushState">每天 09:00 推送 15 条热点</div>
+          </div>
+          <button class="switch" id="pushSwitch" type="button" role="switch" aria-checked="false" aria-label="每日推送开关"><span class="switch-knob"></span></button>
+        </div>
+      </div>
+
+      <div class="card" id="subCard" hidden>
+        <div class="card-title">订阅信息</div>
+        <p class="card-note">复制下面这段，粘贴到 GitHub 仓库的 Settings → Secrets and variables → Actions，名字填 <code>PUSH_SUBSCRIPTION</code>。只做一次，手机换了或重新订阅后再复制一次。</p>
+        <textarea class="sub-box" id="subBox" readonly rows="5" aria-label="订阅信息"></textarea>
+        <button class="btn" id="copySubBtn" type="button">复制订阅信息</button>
+      </div>
+
+      <div class="card">
+        <div class="row row-tap" id="refetchRow">
+          <div class="row-main">
+            <div class="row-title">手动重新抓取</div>
+            <div class="row-sub">打开 GitHub Actions 触发一次</div>
+          </div>
+          <span class="chev">›</span>
+        </div>
+        <div class="row row-tap" id="aboutRow">
+          <div class="row-main">
+            <div class="row-title">关于朝闻</div>
+            <div class="row-sub" id="aboutText">v1 · 每日财经科技热点</div>
+          </div>
+          <span class="chev">›</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <nav class="tabbar" id="tabbar">
+    <button class="tab is-active" type="button" data-view="news">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2z"/><path d="M17 9h2a1 1 0 0 1 1 1v7a2 2 0 0 1-2 2"/><path d="M8 9h5M8 13h5M8 17h3"/></svg>
+      <span>热点</span>
+    </button>
+    <button class="tab" type="button" data-view="settings">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      <span>设置</span>
+    </button>
+  </nav>
+
+  <script src="config.js"></script>
+  <script src="modules/news.js"></script>
+  <script src="modules/push.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "zhaowen",
+  "private": true,
+  "version": "0.1.0",
+  "description": "朝闻 · 每日财经科技热点 PWA",
+  "type": "module",
+  "scripts": {
+    "news": "node scripts/fetch-news.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "keys": "node scripts/gen-vapid.mjs",
+    "push:dry": "node scripts/push.mjs --dry-run",
+    "dev": "node scripts/dev-server.mjs"
+  },
+  "dependencies": {
+    "web-push": "^4.0.0"
+  }
+}

@@ -1,0 +1,32 @@
+name: 抓取热点
+
+on:
+  schedule:
+    # 08:50 北京时间（GitHub 用 UTC）
+    - cron: "50 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: 抓取并生成 Top 15
+        run: node scripts/fetch-news.mjs
+      - name: 提交更新
+        run: |
+          if [ -n "$(git status --porcelain web/data/news.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add web/data/news.json
+            git commit -m "chore: 更新今日热点"
+            git push
+          else
+            echo "内容没有变化，跳过提交"
+          fi
